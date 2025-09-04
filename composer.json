@@ -1,0 +1,19 @@
+{
+    "name": "snr/access_result",
+    "description": "Access result value object",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Snr\\AccessResult\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Semakhin Nikita",
+            "email": "nsemahinbk@mail.ru"
+        }
+    ],
+    "require": {
+        "php": ">=7.3"
+    }
+}
